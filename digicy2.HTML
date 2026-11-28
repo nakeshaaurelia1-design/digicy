@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digicy | Jasa Sosial Media Marketing untuk UMKM dan Brand</title>
+<meta name="description" content="Digicy membuat konten, desain feed Instagram, video reels TikTok, dan mengelola akun sosial media bisnismu. Konsultasi awal gratis lewat WhatsApp.">
+<meta name="keywords" content="jasa sosial media marketing, jasa pembuatan konten, jasa desain feed instagram, jasa admin instagram, jasa konten tiktok, jasa video reels, agensi digital marketing">
+<meta name="theme-color" content="#0B1630">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20fill%3D%22%231E3A8A%22%20fill-rule%3D%22evenodd%22%20d%3D%22M6%203H16A12.5%2012.5%200%200%201%2016%2028H10L3.5%2031V6A3%203%200%200%201%206%203ZM8.5%2016h3.6v7H8.5zM14.2%2012h3.6v11h-3.6zM19.9%208h3.6v15h-3.6z%22%2F%3E%3C%2Fsvg%3E">
+<meta property="og:title" content="Digicy | Jasa Sosial Media Marketing">
+<meta property="og:description" content="Akun bisnismu aktif, rapi, dan dicari pelanggan. Konsultasi awal gratis lewat WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* WARNA: ganti 7 baris ini untuk mengubah seluruh warna web */
+  --paper: #F7F8FB;
+  --clover: #1E3A8A;
+  --ink: #0B1630;
+  --mint: #DDE5F7;
+  --pink: #FFC83D;
+  --butter: #FFF0B8;
+  --muted: #4A5568;
+  --display: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --bd: 2px solid var(--ink);
+  --r: 20px;
+  --pop: 4px 4px 0 var(--ink);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+body { margin: 0; font-family: var(--body); font-weight: 400; font-size: clamp(1.0625rem, 1rem + .2vw, 1.125rem); line-height: 1.65; color: var(--ink); background: var(--paper); -webkit-font-smoothing: antialiased; }
+img, svg { max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, p, ul, ol, dl, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+h1, h2, h3 { font-family: var(--display); font-weight: 700; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.875rem, 1.4rem + 1.2vw, 2.25rem); line-height: 1.2; }
+.wrap { width: min(1160px, 92%); margin-inline: auto; }
+.lede { color: var(--muted); max-width: 52ch; margin-top: 1rem; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--butter); padding: .6rem 1rem; z-index: 100; }
+.skip:focus { left: 8px; top: 8px; }
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: .85rem 1.4rem; font: 600 clamp(.9375rem, .92rem + .1vw, 1rem) var(--body); text-decoration: none; color: var(--ink); background: #fff; border: var(--bd); border-radius: 999px; box-shadow: var(--pop); cursor: pointer; transition: transform .15s, box-shadow .15s; }
+.btn:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink); }
+.btn:active { transform: translate(3px, 3px); box-shadow: 0 0 0 var(--ink); }
+.btn--pink { background: var(--pink); }
+.btn--butter { background: var(--butter); }
+.btn--wa { background: #25D366; }
+.btn--sm { padding: .55rem 1.1rem; font-size: .95rem; box-shadow: 3px 3px 0 var(--ink); }
+.btn[hidden] { display: none; }
+
+.nav { position: sticky; top: 0; z-index: 50; background: var(--paper); border-bottom: var(--bd); }
+.nav__row { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+.logo { display: inline-flex; align-items: center; gap: .7rem; text-decoration: none; font: 700 1.6rem/1 var(--display); letter-spacing: -.02em; }
+.logo svg { width: 38px; height: 38px; }
+.nav__links { display: flex; align-items: center; gap: 1.6rem; font-weight: 500; font-size: clamp(.875rem, .85rem + .1vw, .9375rem); }
+.nav__links a:not(.btn) { text-decoration: none; padding: .3rem 0; border-bottom: 2px solid transparent; }
+.nav__links a:not(.btn):hover { border-color: var(--pink); }
+.nav__toggle { display: none; width: 46px; height: 46px; border: var(--bd); border-radius: 12px; background: #fff; cursor: pointer; font: 600 .9375rem var(--body); }
+
+.hero { padding: 4rem 0 5rem; }
+.hero__grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 3.5rem; align-items: center; }
+.hero h1 { font-size: clamp(2.25rem, 1.2rem + 3.2vw, 3.5rem); line-height: 1.12; }
+.hero .lede { margin-top: 1.4rem; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+.hero__fine { margin-top: 1.4rem; font-size: .95rem; color: var(--muted); }
+
+.feed { background: #fff; border: var(--bd); border-radius: 26px; padding: 1rem; box-shadow: 8px 8px 0 var(--ink); transform: rotate(1.4deg); max-width: 520px; margin-left: auto; }
+.feed__top { display: flex; align-items: center; gap: .7rem; padding: .2rem .2rem .9rem; }
+.feed__top .av { width: 40px; height: 40px; border-radius: 50%; background: var(--mint); border: var(--bd); display: grid; place-items: center; }
+.feed__top .av svg { width: 22px; height: 22px; }
+.feed__top b { display: block; line-height: 1.2; }
+.feed__top small { color: var(--muted); font-size: .8rem; }
+.feed__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; }
+.tile { aspect-ratio: 1; border: var(--bd); border-radius: 14px; padding: .6rem; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden; position: relative; font-size: .68rem; font-weight: 600; line-height: 1.25; animation: pop .55s cubic-bezier(.2, .9, .3, 1.3) backwards; animation-delay: calc(var(--i) * 70ms + 150ms); }
+.tile strong { font: 700 clamp(.72rem, 1.6vw, .98rem)/1.2 var(--display); letter-spacing: -.02em; }
+@keyframes pop { from { opacity: 0; transform: scale(.6) rotate(-6deg); } }
+.t-promo { background: var(--pink); }
+.t-tip { background: var(--mint); }
+.t-reel { background: var(--ink); color: #fff; }
+.t-reel .play { margin: auto; width: 0; height: 0; border-left: 20px solid var(--butter); border-top: 12px solid transparent; border-bottom: 12px solid transparent; }
+.t-reel .bar { display: block; height: 4px; border-radius: 4px; background: rgba(255,255,255,.3); position: relative; margin-top: .3rem; }
+.t-reel .bar::after { content: ""; position: absolute; inset: 0 40% 0 0; background: var(--butter); border-radius: 4px; }
+.t-menu { background: var(--butter); }
+.t-menu .plate { width: 64%; aspect-ratio: 1; border-radius: 50%; background: #fff; border: var(--bd); margin: auto; box-shadow: inset 0 0 0 7px #fff, inset 0 0 0 9px var(--ink); }
+.t-logo { background: var(--clover); align-items: center; justify-content: center; }
+.t-logo svg { width: 62%; }
+.t-carousel { background: #fff; }
+.dots { display: flex; gap: 4px; }
+.dots i { width: 7px; height: 7px; border-radius: 50%; border: 1.5px solid var(--ink); }
+.dots i:first-child { background: var(--ink); }
+.t-story { background: #fff; align-items: center; text-align: center; }
+.ring { width: 54px; height: 54px; border-radius: 50%; background: conic-gradient(var(--pink), var(--butter), var(--pink)); display: grid; place-items: center; margin-top: .3rem; }
+.ring::after { content: ""; width: 42px; height: 42px; border-radius: 50%; background: var(--clover); border: 3px solid #fff; }
+.t-plan { background: #fff; }
+.t-plan li { display: flex; align-items: center; gap: .35rem; }
+.t-plan li::before { content: ""; width: 10px; height: 10px; border: 1.5px solid var(--ink); border-radius: 3px; flex-shrink: 0; }
+.t-plan li.done::before { background: var(--clover); }
+.t-cta { background: var(--ink); color: var(--butter); }
+
+.platforms { background: var(--ink); color: var(--butter); }
+.platforms__row { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 2rem; padding: 1rem 0; font-weight: 600; }
+.platforms__row span { color: #fff; opacity: .75; font-weight: 400; }
+
+.sec { padding: 5.5rem 0; }
+.sec--mint { background: var(--mint); border-block: var(--bd); }
+.sec--ink { background: var(--ink); color: #fff; }
+.sec--ink h2 { color: #fff; }
+.sec--ink .lede { color: rgba(255,255,255,.78); }
+
+.svc { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 4rem; }
+.svc__head { position: sticky; top: 110px; align-self: start; }
+.svc__list { border-top: var(--bd); }
+.svc__item { display: grid; grid-template-columns: 1fr 1.1fr; gap: 1.5rem; padding: 1.6rem 1rem; border-bottom: var(--bd); transition: background .2s; }
+.svc__item:hover { background: var(--mint); }
+.svc__item h3 { font-size: 1.2rem; line-height: 1.3; }
+.svc__item p { color: var(--muted); }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .8rem; }
+.tags span { font-size: .82rem; font-weight: 600; padding: .15rem .65rem; border: 1.5px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); }
+
+.talk { display: grid; grid-template-columns: .9fr 1.1fr; gap: 4rem; align-items: center; }
+.steps { margin-top: 2rem; display: grid; gap: .9rem; counter-reset: s; }
+.steps li { counter-increment: s; display: flex; gap: .9rem; align-items: baseline; font-weight: 600; }
+.steps li::before { content: counter(s); flex-shrink: 0; width: 32px; height: 32px; display: grid; place-items: center; border: var(--bd); border-radius: 50%; background: var(--butter); font: 700 .9rem var(--display); }
+.wa { background: #ECE5DD; border: var(--bd); border-radius: 22px; overflow: hidden; box-shadow: 6px 6px 0 var(--ink); }
+.wa__bar { background: #0B6B4F; color: #fff; display: flex; align-items: center; gap: .8rem; padding: .8rem 1rem; }
+.wa__av { width: 38px; height: 38px; border-radius: 50%; background: var(--mint); display: grid; place-items: center; }
+.wa__av svg { width: 22px; height: 22px; }
+.wa__bar b { display: block; line-height: 1.2; }
+.wa__bar small { opacity: .8; font-size: .8rem; }
+.wa__body { padding: 1.1rem; display: grid; gap: .6rem; }
+.msg { max-width: 82%; padding: .55rem .8rem .35rem; border-radius: 12px; font-size: .95rem; line-height: 1.5; box-shadow: 0 1px 0 rgba(0,0,0,.12); color: #111; white-space: pre-wrap; overflow-wrap: anywhere; }
+.msg time { display: block; text-align: right; font-size: .68rem; color: #667781; margin-top: .1rem; }
+.msg--in { background: #fff; border-top-left-radius: 2px; justify-self: start; }
+.msg--out { background: #D9FDD3; border-top-right-radius: 2px; justify-self: end; }
+.talk__note { margin-top: .9rem; font-size: .88rem; color: var(--muted); }
+
+.formats { display: flex; align-items: flex-end; gap: 2.5rem; margin-top: 3rem; flex-wrap: wrap; }
+.fmt { flex: 0 0 auto; }
+.fmt figcaption { margin-top: .8rem; font-weight: 600; line-height: 1.35; }
+.fmt figcaption small { display: block; font-weight: 400; color: var(--muted); }
+.frame { border: var(--bd); border-radius: 18px; overflow: hidden; box-shadow: var(--pop); position: relative; display: flex; flex-direction: column; justify-content: space-between; padding: 1.1rem; }
+.frame--feed { width: 270px; aspect-ratio: 1; background: var(--clover); color: #fff; }
+.frame--feed strong { font: 700 2rem/1.1 var(--display); letter-spacing: -.02em; }
+.frame--feed .sun { position: absolute; right: -30px; bottom: -30px; width: 130px; height: 130px; border-radius: 50%; background: var(--butter); border: var(--bd); }
+.frame--feed small, .frame--car small, .frame--story small { font-weight: 700; }
+.frame--car { width: 270px; aspect-ratio: 4/5; background: #fff; }
+.frame--car strong { font: 700 1.6rem/1.15 var(--display); letter-spacing: -.02em; max-width: 11ch; }
+.frame--car .peek { position: absolute; right: -52px; top: 18%; bottom: 18%; width: 90px; background: var(--butter); border: var(--bd); border-radius: 14px; }
+.frame--story { width: 220px; aspect-ratio: 9/16; background: var(--pink); }
+.frame--story .prog { display: flex; gap: 4px; }
+.frame--story .prog i { flex: 1; height: 4px; border-radius: 4px; background: color-mix(in srgb, var(--ink) 28%, transparent); }
+.frame--story .prog i:first-child { background: var(--ink); }
+.poll { background: #fff; border: var(--bd); border-radius: 14px; padding: .8rem; font-size: .88rem; font-weight: 700; }
+.poll span { display: block; margin-top: .5rem; padding: .35rem .6rem; border: 1.5px solid var(--ink); border-radius: 8px; font-weight: 600; }
+.poll span:first-of-type { background: var(--mint); }
+
+.period { display: inline-flex; border: var(--bd); border-radius: 999px; padding: 4px; background: #fff; margin-top: 1.6rem; }
+.period button { border: 0; background: transparent; font: 600 .95rem var(--body); padding: .5rem 1.1rem; border-radius: 999px; cursor: pointer; color: var(--ink); }
+.period button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.plans { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.4rem; margin-top: 2.5rem; align-items: start; }
+.plan { border: var(--bd); border-radius: var(--r); padding: 1.9rem; display: flex; flex-direction: column; gap: 1.2rem; position: relative; }
+.plan--a { background: #fff; }
+.plan--b { background: var(--clover); color: #fff; box-shadow: 6px 6px 0 var(--ink); padding-block: 2.4rem; }
+.plan--c { background: var(--ink); color: #fff; }
+.plan h3 { font-size: 1.6rem; }
+.plan__for { font-size: .96rem; opacity: .85; min-height: 3em; }
+.price { font: 700 2.2rem/1 var(--display); letter-spacing: -.02em; }
+.price small { font: 500 .95rem var(--body); letter-spacing: 0; opacity: .8; margin-left: .3rem; }
+.plan__note { font-size: .86rem; opacity: .8; margin-top: -.6rem; min-height: 1.3em; }
+.plan ul { display: grid; gap: .6rem; font-size: .98rem; }
+.plan li { padding-left: 1.5rem; position: relative; }
+.plan li::before { content: ""; position: absolute; left: 0; top: .5em; width: 12px; height: 7px; border-left: 3px solid var(--pink); border-bottom: 3px solid var(--pink); transform: rotate(-45deg); }
+.plan--a li::before { border-color: var(--clover); }
+.plan--b li::before, .plan--c li::before { border-color: var(--butter); }
+.flag { position: absolute; top: -15px; right: 1.4rem; background: var(--pink); color: var(--ink); font-weight: 700; font-size: .85rem; padding: .25rem .9rem; border: var(--bd); border-radius: 999px; }
+.fine { margin-top: 1.6rem; font-size: .9rem; color: var(--muted); }
+
+.order { display: grid; grid-template-columns: 1.2fr .8fr; gap: 2.5rem; margin-top: 2.5rem; align-items: start; }
+.wizard { background: var(--paper); color: var(--ink); border-radius: var(--r); border: var(--bd); padding: 2rem; }
+.stepper { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; font-weight: 600; font-size: .95rem; margin-bottom: 1.8rem; }
+.stepper li { display: flex; align-items: center; gap: .5rem; color: var(--muted); }
+.stepper li:not(:last-child)::after { content: ""; width: 28px; height: 2px; background: var(--ink); opacity: .3; margin-left: .3rem; }
+.stepper i { font-style: normal; width: 30px; height: 30px; display: grid; place-items: center; border: var(--bd); border-radius: 50%; background: #fff; color: var(--ink); font: 700 .85rem var(--display); }
+.stepper li.is-on { color: var(--ink); }
+.stepper li.is-on i { background: var(--butter); }
+.stepper li.is-done i { background: var(--clover); color: #fff; }
+.step { display: none; }
+.step.is-active { display: grid; gap: 1.3rem; animation: slide .3s ease; }
+@keyframes slide { from { opacity: 0; transform: translateX(14px); } }
+.step > h3 { font-size: 1.25rem; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend, .lbl { font-weight: 700; font-size: .95rem; padding: 0; margin-bottom: .5rem; display: block; }
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; }
+.choice { position: relative; display: block; }
+.choice input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.choice > span { display: grid; gap: .1rem; height: 100%; padding: .85rem 1rem; border: var(--bd); border-radius: 14px; background: #fff; transition: background .15s, box-shadow .15s; }
+.choice b { font-size: 1rem; }
+.choice small { color: var(--muted); font-size: .86rem; line-height: 1.35; }
+.choice em { font-style: normal; font-weight: 700; color: var(--clover); font-size: .95rem; }
+.choice input:checked + span { background: var(--butter); box-shadow: var(--pop); }
+.choice input:checked + span small, .choice input:checked + span em { color: var(--ink); }
+.choice input:focus-visible + span { outline: 3px solid var(--pink); outline-offset: 2px; }
+.choice--pill > span { padding: .6rem .8rem; text-align: center; border-radius: 999px; font-weight: 600; font-size: .95rem; }
+.field { display: grid; gap: .35rem; }
+.field label { font-weight: 700; font-size: .95rem; }
+input[type="text"], select, textarea { width: 100%; padding: .8rem 1rem; font: 400 1rem var(--body); color: var(--ink); background: #fff; border: var(--bd); border-radius: 12px; }
+textarea { resize: vertical; }
+.err { color: #B0123F; font-weight: 600; font-size: .9rem; min-height: 0; }
+.err:empty { display: none; }
+.field.bad input { border-color: #B0123F; }
+.review { display: grid; gap: .5rem; padding: 1rem 1.2rem; background: #fff; border: var(--bd); border-radius: 14px; }
+.review div { display: flex; justify-content: space-between; gap: 1rem; }
+.review dt { color: var(--muted); }
+.review dd { font-weight: 700; text-align: right; }
+.wizard__nav { display: flex; gap: .8rem; justify-content: flex-end; margin-top: 1.8rem; flex-wrap: wrap; }
+
+.side { position: sticky; top: 100px; display: grid; gap: 1rem; }
+.wa--prev .wa__body { min-height: 220px; align-content: start; }
+.wa--prev .msg { max-width: 100%; font-size: .9rem; }
+.total { background: var(--butter); color: var(--ink); border: var(--bd); border-radius: 16px; padding: 1rem 1.2rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.total span { font-weight: 600; }
+.total b { font: 700 1.3rem var(--display); letter-spacing: -.02em; text-align: right; }
+.side__note { font-size: .88rem; color: rgba(255,255,255,.75); }
+
+.faq { display: grid; grid-template-columns: .8fr 1.2fr; gap: 4rem; }
+.faq__list { border-top: var(--bd); }
+.faq details { border-bottom: var(--bd); }
+.faq summary { cursor: pointer; list-style: none; padding: 1.3rem 0; font-weight: 700; font-size: 1.08rem; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font: 700 1.5rem/1 var(--display); transition: transform .2s; }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { padding-bottom: 1.3rem; color: var(--muted); max-width: 60ch; }
+
+.close { background: var(--pink); border-top: var(--bd); padding: 4.5rem 0; }
+.close__row { display: flex; align-items: center; justify-content: space-between; gap: 2rem; flex-wrap: wrap; }
+.close h2 { max-width: 20ch; }
+
+.foot { background: var(--ink); color: rgba(255,255,255,.78); padding: 3.5rem 0 2rem; font-size: .98rem; }
+.foot__grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+.foot .logo { display: inline-flex; color: #fff; }
+.foot h3 { color: #fff; font: 700 .95rem var(--display); margin-bottom: .8rem; }
+.foot a { display: block; text-decoration: none; margin-bottom: .45rem; }
+.foot a:hover { color: var(--butter); }
+.foot p { margin-top: .8rem; max-width: 36ch; }
+.foot__copy { border-top: 1px solid rgba(255,255,255,.18); margin-top: 2.5rem; padding-top: 1.2rem; font-size: .88rem; }
+
+.wa-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: #25D366; border: var(--bd); box-shadow: var(--pop); display: grid; place-items: center; transition: transform .15s; }
+.wa-float:hover { transform: translate(-2px, -2px); }
+.wa-float svg { width: 28px; height: 28px; fill: var(--ink); }
+
+@media (max-width: 960px) {
+  .hero__grid, .talk, .svc, .faq, .order { grid-template-columns: 1fr; }
+  .svc__head { position: static; }
+  .feed { margin: 1rem auto 0; transform: none; }
+  .plans { grid-template-columns: 1fr; }
+  .plan--b { padding-block: 1.9rem; }
+  .side { position: static; }
+  .foot__grid { grid-template-columns: 1fr 1fr; }
+  .foot__grid > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 760px) {
+  .nav__toggle { display: block; }
+  .nav__links { position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0; background: var(--paper); border-bottom: var(--bd); padding: .5rem 4% 1.2rem; display: none; }
+  .nav__links.open { display: flex; }
+  .nav__links a:not(.btn) { padding: .9rem 0; border-bottom: 1px solid color-mix(in srgb, var(--ink) 15%, transparent); }
+  .nav__links .btn { margin-top: 1rem; }
+  .sec { padding: 3.8rem 0; }
+  .hero { padding: 2.5rem 0 3.5rem; }
+  .svc__item { grid-template-columns: 1fr; gap: .6rem; padding-inline: 0; }
+  .grid2, .grid3 { grid-template-columns: 1fr; }
+  .wizard { padding: 1.3rem; }
+  .formats { gap: 2rem; }
+  .frame--car .peek { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#pesan">Lompat ke form pesanan</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 32 32"><path fill-rule="evenodd" d="M6 3H16A12.5 12.5 0 0 1 16 28H10L3.5 31V6A3 3 0 0 1 6 3ZM8.5 16h3.6v7H8.5zM14.2 12h3.6v11h-3.6zM19.9 8h3.6v15h-3.6z"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="wrap nav__row">
+    <a href="#atas" class="logo" aria-label="Digicy">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#logo" style="fill:var(--clover)"/></svg>
+      Digicy
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+    <nav class="nav__links" id="navLinks" aria-label="Menu utama">
+      <a href="#layanan">Layanan</a>
+      <a href="#proses">Cara kerja</a>
+      <a href="#paket">Paket</a>
+      <a href="#faq">FAQ</a>
+      <a href="#pesan" class="btn btn--pink btn--sm">Pesan sekarang</a>
+    </nav>
+  </div>
+</header>
+
+<main id="atas">
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <h1>Akun bisnismu aktif, rapi, dan dicari pelanggan.</h1>
+        <p class="lede">Digicy membuat konten, desain, dan video untuk Instagram, TikTok, dan Facebook. Kamu fokus jualan, kami urus tampilannya.</p>
+        <div class="hero__actions">
+          <a href="#pesan" class="btn btn--pink">Konsultasi gratis di WhatsApp</a>
+          <a href="#paket" class="btn">Lihat paket</a>
+        </div>
+        <p class="hero__fine">Konsultasi awal gratis. Kami membalas di jam kerja.</p>
+      </div>
+      <div class="feed" aria-hidden="true">
+        <div class="feed__top">
+          <span class="av"><svg viewBox="0 0 32 32"><use href="#logo" style="fill:var(--clover)"/></svg></span>
+          <div><b>@kopisenja.id</b><small>Ilustrasi feed bisnis</small></div>
+        </div>
+        <div class="feed__grid">
+          <div class="tile t-promo" style="--i:0"><small>Promo gajian</small><strong>Diskon 20%</strong><small>sampai 30 Nov</small></div>
+          <div class="tile t-tip" style="--i:1"><strong>Jam posting terbaik?</strong><small>3 tips singkat</small></div>
+          <div class="tile t-reel" style="--i:2"><small>Reels</small><span class="play"></span><span class="bar"></span></div>
+          <div class="tile t-menu" style="--i:3"><small>Menu baru</small><span class="plate"></span></div>
+          <div class="tile t-logo" style="--i:4"><svg viewBox="0 0 32 32"><use href="#logo" style="fill:var(--butter)"/></svg></div>
+          <div class="tile t-carousel" style="--i:5"><small>1 / 5</small><strong>5 alasan kopi lokal wajib dicoba</strong><span class="dots"><i></i><i></i><i></i></span></div>
+          <div class="tile t-story" style="--i:6"><small>Sorotan</small><span class="ring"></span><small>Promo</small></div>
+          <div class="tile t-plan" style="--i:7"><small>Konten minggu ini</small><ul><li class="done">Senin</li><li class="done">Rabu</li><li>Jumat</li></ul></div>
+          <div class="tile t-cta" style="--i:8"><strong>Giliran <span style="white-space:nowrap">brand-mu</span></strong><small>Mulai dari chat</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="platforms">
+    <div class="wrap platforms__row">
+      <span>Kami kelola</span><b>Instagram</b><b>TikTok</b><b>Facebook</b><b>YouTube Shorts</b><b>WhatsApp Business</b>
+    </div>
+  </div>
+
+  <section class="sec" id="layanan">
+    <div class="wrap svc">
+      <div class="svc__head">
+        <h2>Semua kebutuhan akun bisnismu, dari ide sampai laporan</h2>
+        <p class="lede">Ambil satu layanan saja, atau gabungkan lewat paket bulanan.</p>
+      </div>
+      <ul class="svc__list">
+        <li class="svc__item"><div><h3>Pembuatan konten</h3></div><div><p>Ide, naskah, caption, dan kalender posting yang disusun dari apa yang dicari calon pelangganmu.</p><div class="tags"><span>Kalender konten</span><span>Caption</span><span>Hashtag</span></div></div></li>
+        <li class="svc__item"><div><h3>Desain feed dan carousel</h3></div><div><p>Tampilan feed yang seragam dan mudah dikenali, lengkap dengan template yang bisa kamu pakai lagi.</p><div class="tags"><span>Feed</span><span>Carousel</span><span>Story</span><span>Template</span></div></div></li>
+        <li class="svc__item"><div><h3>Video reels dan TikTok</h3></div><div><p>Konsep, pengambilan gambar, editing, subtitle, dan musik untuk video pendek yang enak ditonton.</p><div class="tags"><span>Reels</span><span>TikTok</span><span>YouTube Shorts</span></div></div></li>
+        <li class="svc__item"><div><h3>Admin sosial media</h3></div><div><p>Posting sesuai jadwal, balas komentar dan DM, dan jaga akun tetap hidup selagi kamu melayani pelanggan.</p><div class="tags"><span>Posting</span><span>Komentar</span><span>DM</span></div></div></li>
+        <li class="svc__item"><div><h3>Iklan berbayar</h3></div><div><p>Pengaturan Meta Ads dan TikTok Ads dengan target yang jelas. Budget iklan dibayar langsung ke platform.</p><div class="tags"><span>Meta Ads</span><span>TikTok Ads</span></div></div></li>
+        <li class="svc__item"><div><h3>Strategi dan laporan</h3></div><div><p>Riset kata kunci dan kompetitor, lalu laporan bulanan yang mudah dibaca.</p><div class="tags"><span>Riset</span><span>Laporan bulanan</span></div></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec sec--mint" id="proses">
+    <div class="wrap talk">
+      <div>
+        <h2>Begini obrolan kita biasanya berjalan</h2>
+        <p class="lede">Semua dimulai dari chat. Kamu tahu isi dan biaya paketnya sebelum kita mulai.</p>
+        <ol class="steps">
+          <li>Ceritakan bisnis dan targetmu</li>
+          <li>Sepakati paket dan jadwal</li>
+          <li>Cek konten sebelum tayang</li>
+          <li>Konten tayang, laporan datang tiap bulan</li>
+        </ol>
+      </div>
+      <div>
+        <div class="wa" role="img" aria-label="Contoh percakapan WhatsApp antara pelanggan dan Digicy">
+          <div class="wa__bar"><span class="wa__av"><svg viewBox="0 0 32 32"><use href="#logo" style="fill:var(--clover)"/></svg></span><div><b>Digicy</b><small>Balas di jam kerja</small></div></div>
+          <div class="wa__body">
+            <p class="msg msg--in">Halo, aku punya kedai kopi tapi Instagram-ku sepi. Bisa dibantu?<time>09.12</time></p>
+            <p class="msg msg--out">Bisa! Ceritakan sedikit: produknya apa, targetnya siapa, dan hasil apa yang kamu mau dalam 3 bulan?<time>09.14</time></p>
+            <p class="msg msg--in">Targetnya anak kampus. Mau lebih ramai dan ada yang order lewat DM.<time>09.15</time></p>
+            <p class="msg msg--out">Siap. Kami kirim usulan paket, contoh konsep, dan kalender konten. Kalau cocok, konten pertama siap dalam 3-5 hari kerja.<time>09.20</time></p>
+            <p class="msg msg--out">Setiap konten kamu cek dulu sebelum tayang, dan tiap bulan kamu terima laporan hasilnya.<time>09.21</time></p>
+          </div>
+        </div>
+        <p class="talk__note">Contoh percakapan untuk gambaran alur.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="format">
+    <div class="wrap">
+      <h2>Satu brand, tiga bentuk konten</h2>
+      <p class="lede">Setiap tempat tayang punya ukuran dan kebiasaan sendiri. Kami menyiapkan semuanya agar tampil pas.</p>
+      <div class="formats">
+        <figure class="fmt" style="margin:0">
+          <div class="frame frame--feed"><small>Feed</small><strong>Beli 1<br>gratis 1</strong><span class="sun"></span></div>
+          <figcaption>Postingan feed<small>1080 x 1080 px</small></figcaption>
+        </figure>
+        <figure class="fmt" style="margin:0">
+          <div class="frame frame--car"><small>1 / 5</small><strong>5 tips caption yang dibaca sampai habis</strong><span class="peek"></span></div>
+          <figcaption>Carousel<small>1080 x 1350 px</small></figcaption>
+        </figure>
+        <figure class="fmt" style="margin:0">
+          <div class="frame frame--story"><div class="prog"><i></i><i></i><i></i></div><div class="poll">Kopi apa yang cocok buatmu?<span>Susu gula aren</span><span>Americano</span></div><small>Geser ke atas</small></div>
+          <figcaption>Story dan reels<small>1080 x 1920 px</small></figcaption>
+        </figure>
+      </div>
+      <p class="fine">Contoh konsep. Ganti dengan hasil karya Digicy saat portofolio sudah siap.</p>
+    </div>
+  </section>
+
+  <section class="sec sec--mint" id="paket">
+    <div class="wrap">
+      <h2>Pilih paket sesuai tahap bisnismu</h2>
+      <p class="lede">Harga per bulan, belum termasuk budget iklan. Butuh yang lain? Pilih paket custom saat memesan.</p>
+      <div class="period" role="group" aria-label="Durasi langganan">
+        <button type="button" data-period="1" aria-pressed="true">Bulanan</button>
+        <button type="button" data-period="3" aria-pressed="false">3 bulan, hemat 10%</button>
+      </div>
+      <div class="plans">
+        <article class="plan plan--a">
+          <h3>Starter</h3>
+          <p class="plan__for">Untuk bisnis yang baru mulai aktif di sosial media.</p>
+          <p class="price">Rp <span data-price="starter"></span><small>/bulan</small></p>
+          <p class="plan__note" data-note="starter"></p>
+          <ul><li>1 platform (Instagram atau TikTok)</li><li>12 desain feed per bulan</li><li>4 story</li><li>Caption dan hashtag</li><li>2x revisi per konten</li></ul>
+          <button type="button" class="btn" data-pick="starter">Pilih Starter</button>
+        </article>
+        <article class="plan plan--b">
+          <span class="flag">Paling banyak dipilih</span>
+          <h3>Growth</h3>
+          <p class="plan__for">Untuk bisnis yang ingin akunnya berkembang konsisten.</p>
+          <p class="price">Rp <span data-price="growth"></span><small>/bulan</small></p>
+          <p class="plan__note" data-note="growth"></p>
+          <ul><li>2 platform</li><li>16 desain feed atau carousel</li><li>4 video reels atau TikTok</li><li>8 story</li><li>Admin dan balas komentar</li><li>Laporan performa bulanan</li></ul>
+          <button type="button" class="btn btn--pink" data-pick="growth">Pilih Growth</button>
+        </article>
+        <article class="plan plan--c">
+          <h3>Premium</h3>
+          <p class="plan__for">Untuk brand yang ingin tampil maksimal dan terukur.</p>
+          <p class="price">Rp <span data-price="premium"></span><small>/bulan</small></p>
+          <p class="plan__note" data-note="premium"></p>
+          <ul><li>3 platform</li><li>24 desain feed atau carousel</li><li>8 video reels atau TikTok</li><li>Story harian</li><li>Kelola iklan (budget terpisah)</li><li>Riset strategi dan kompetitor</li><li>Respon prioritas</li></ul>
+          <button type="button" class="btn btn--butter" data-pick="premium">Pilih Premium</button>
+        </article>
+      </div>
+      <p class="fine">Harga di atas adalah contoh dan bisa disesuaikan setelah kita membahas kebutuhanmu.</p>
+    </div>
+  </section>
+
+  <section class="sec sec--ink" id="pesan">
+    <div class="wrap">
+      <h2>Susun pesananmu, lanjut ngobrol di WhatsApp</h2>
+      <p class="lede">Belum ada pembayaran di sini. Harga final kami konfirmasi lewat chat.</p>
+      <div class="order">
+        <div class="wizard" id="wizard">
+          <ol class="stepper" aria-label="Langkah pemesanan">
+            <li class="is-on" data-s="1"><i>1</i>Paket</li>
+            <li data-s="2"><i>2</i>Bisnismu</li>
+            <li data-s="3"><i>3</i>Kirim</li>
+          </ol>
+          <form id="orderForm" novalidate>
+            <div class="step is-active" data-step="1">
+              <fieldset>
+                <legend>Pilih paket</legend>
+                <div class="grid2">
+                  <label class="choice"><input type="radio" name="plan" value="starter"><span><b>Starter</b><em>Rp <i data-price="starter" style="font-style:normal"></i>/bln</em><small>1 platform, 12 desain feed</small></span></label>
+                  <label class="choice"><input type="radio" name="plan" value="growth"><span><b>Growth</b><em>Rp <i data-price="growth" style="font-style:normal"></i>/bln</em><small>2 platform, desain dan video</small></span></label>
+                  <label class="choice"><input type="radio" name="plan" value="premium"><span><b>Premium</b><em>Rp <i data-price="premium" style="font-style:normal"></i>/bln</em><small>3 platform, lengkap dengan iklan</small></span></label>
+                  <label class="choice"><input type="radio" name="plan" value="custom"><span><b>Custom</b><em>Dibahas bersama</em><small>Belum tahu atau butuh yang lain</small></span></label>
+                </div>
+                <p class="err" id="err-plan" role="alert"></p>
+              </fieldset>
+              <fieldset>
+                <legend>Durasi</legend>
+                <div class="grid2">
+                  <label class="choice choice--pill"><input type="radio" name="period" value="1" checked><span>1 bulan</span></label>
+                  <label class="choice choice--pill"><input type="radio" name="period" value="3"><span>3 bulan, hemat 10%</span></label>
+                </div>
+              </fieldset>
+              <fieldset>
+                <legend>Tambahan (opsional)</legend>
+                <div class="grid3">
+                  <label class="choice"><input type="checkbox" name="addon" value="reels"><span><b>2 reels</b><small>+Rp 500.000/bln</small></span></label>
+                  <label class="choice"><input type="checkbox" name="addon" value="ads"><span><b>Kelola iklan</b><small>+Rp 750.000/bln</small></span></label>
+                  <label class="choice"><input type="checkbox" name="addon" value="kit"><span><b>Brand kit</b><small>+Rp 400.000/bln</small></span></label>
+                </div>
+              </fieldset>
+            </div>
+
+            <div class="step" data-step="2">
+              <div class="grid2">
+                <div class="field" id="f-name">
+                  <label for="name">Nama kamu</label>
+                  <input type="text" id="name" name="name" autocomplete="name" placeholder="Contoh: Sinta">
+                  <p class="err" id="err-name" role="alert"></p>
+                </div>
+                <div class="field" id="f-biz">
+                  <label for="biz">Nama bisnis</label>
+                  <input type="text" id="biz" name="biz" placeholder="Contoh: Kopi Senja">
+                  <p class="err" id="err-biz" role="alert"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="type">Jenis bisnis</label>
+                <select id="type" name="type">
+                  <option>Kuliner atau kafe</option>
+                  <option>Fashion</option>
+                  <option>Kecantikan atau kesehatan</option>
+                  <option>Jasa atau edukasi</option>
+                  <option>Toko online</option>
+                  <option>Lainnya</option>
+                </select>
+              </div>
+              <fieldset>
+                <legend>Platform utama</legend>
+                <div class="grid2">
+                  <label class="choice choice--pill"><input type="radio" name="platform" value="Instagram" checked><span>Instagram</span></label>
+                  <label class="choice choice--pill"><input type="radio" name="platform" value="TikTok"><span>TikTok</span></label>
+                  <label class="choice choice--pill"><input type="radio" name="platform" value="Facebook"><span>Facebook</span></label>
+                  <label class="choice choice--pill"><input type="radio" name="platform" value="Beberapa platform"><span>Beberapa platform</span></label>
+                </div>
+              </fieldset>
+              <div class="field">
+                <label for="note">Target atau catatan (opsional)</label>
+                <textarea id="note" name="note" rows="3" placeholder="Contoh: ingin lebih ramai dan dapat order lewat DM dalam 3 bulan"></textarea>
+              </div>
+            </div>
+
+            <div class="step" data-step="3">
+              <h3>Cek pesananmu</h3>
+              <dl class="review" id="review"></dl>
+              <p>Klik Kirim ke WhatsApp, dan pesan di samping akan terbuka di aplikasimu. Kamu tinggal menekan kirim di sana.</p>
+            </div>
+
+            <div class="wizard__nav">
+              <button type="button" class="btn" id="prevBtn" hidden>Kembali</button>
+              <button type="button" class="btn btn--pink" id="nextBtn">Lanjut</button>
+              <button type="submit" class="btn btn--wa" id="sendBtn" hidden>Kirim ke WhatsApp</button>
+            </div>
+          </form>
+        </div>
+
+        <aside class="side" aria-label="Pratinjau pesan WhatsApp">
+          <div class="wa wa--prev">
+            <div class="wa__bar"><span class="wa__av"><svg viewBox="0 0 32 32"><use href="#logo" style="fill:var(--clover)"/></svg></span><div><b>Digicy</b><small>Pratinjau pesanmu</small></div></div>
+            <div class="wa__body"><div class="msg msg--out" id="bubble"></div></div>
+          </div>
+          <div class="total"><span>Perkiraan biaya</span><b id="total">Pilih paket dulu</b></div>
+          <p class="side__note">Pesan ini terisi otomatis dari pilihanmu.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap faq">
+      <h2>Pertanyaan yang sering muncul</h2>
+      <div class="faq__list">
+        <details><summary>Berapa lama sampai konten pertama jadi?</summary><p>Biasanya 3-5 hari kerja setelah brief dan paket disepakati. Kamu cek dulu sebelum konten tayang.</p></details>
+        <details><summary>Apakah harga sudah termasuk budget iklan?</summary><p>Belum. Biaya jasa dan budget iklan dipisah. Budget iklan dibayar langsung ke platform sesuai kesepakatan.</p></details>
+        <details><summary>Bagaimana kalau saya mau revisi?</summary><p>Revisi tersedia sesuai ketentuan paket. Kirim masukanmu lewat WhatsApp dan kami perbaiki.</p></details>
+        <details><summary>Apakah bisa berhenti kapan saja?</summary><p>Layanan berjalan per bulan atau per 3 bulan. Ketentuan perpanjangan dan penghentian kami jelaskan sebelum mulai.</p></details>
+        <details><summary>Bagaimana kalau kebutuhan saya berbeda dari paket?</summary><p>Pilih Custom di form pesanan dan ceritakan kebutuhanmu. Kami buatkan penawaran yang sesuai.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap close__row">
+      <h2>Punya bisnis yang mau lebih ramai di sosial media?</h2>
+      <a href="#pesan" class="btn">Konsultasi gratis di WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__grid">
+      <div>
+        <a href="#atas" class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#logo" style="fill:var(--butter)"/></svg>Digicy</a>
+        <p>Jasa sosial media marketing untuk UMKM dan brand yang ingin bertumbuh.</p>
+      </div>
+      <div>
+        <h3>Menu</h3>
+        <a href="#layanan">Layanan</a>
+        <a href="#paket">Paket</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div>
+        <h3>Kontak</h3>
+        <a href="#" id="footerWa" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://instagram.com/digicy" target="_blank" rel="noopener">Instagram @digicy</a>
+        <span>Senin sampai Sabtu, 09.00-17.00 WIB</span>
+      </div>
+    </div>
+    <p class="foot__copy">© <span id="year"></span> Digicy. Semua hak dilindungi.</p>
+  </div>
+</footer>
+
+<a href="#" class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Chat WhatsApp Digicy">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.6 1.4c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.3zM12 21.7c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.9-9.8 2.6 0 5.1 1 6.9 2.9a9.700 9.700 0 0 1 2.9 6.9c0 5.4-4.4 9.9-9.8 9.9z"/></svg>
+</a>
+
+<script>
+(() => {
+  /* PENGATURAN: ubah di sini */
+  const CONFIG = {
+    waNumber: "6283185330081",   // format 62..., tanpa +, spasi, atau 0 di depan
+    brand: "Digicy",
+    discount3: 0.10
+  };
+  const PLANS = {
+    starter: { name: "Starter", price: 1500000 },
+    growth:  { name: "Growth",  price: 3000000 },
+    premium: { name: "Premium", price: 5500000 },
+    custom:  { name: "Custom",  price: 0 }
+  };
+  const ADDONS = {
+    reels: { name: "Tambah 2 video reels", price: 500000 },
+    ads:   { name: "Kelola iklan",         price: 750000 },
+    kit:   { name: "Brand kit",            price: 400000 }
+  };
+
+  const $  = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const rp = n => "Rp " + n.toLocaleString("id-ID");
+  const num = n => n.toLocaleString("id-ID");
+  const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const waLink = t => `https://wa.me/${CONFIG.waNumber}` + (t ? `?text=${encodeURIComponent(t)}` : "");
+  const form = $("#orderForm");
+  const val = n => ((form.elements[n] && form.elements[n].value) || "").trim();
+
+  const hello = `Halo ${CONFIG.brand}, saya mau konsultasi tentang jasa sosial media marketing.`;
+  $("#waFloat").href = waLink(hello);
+  $("#footerWa").href = waLink(hello);
+  $("#year").textContent = new Date().getFullYear();
+
+  const toggle = $("#navToggle"), links = $("#navLinks");
+  toggle.addEventListener("click", () => {
+    const open = links.classList.toggle("open");
+    toggle.setAttribute("aria-expanded", String(open));
+  });
+  $$("#navLinks a").forEach(a => a.addEventListener("click", () => {
+    links.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+  }));
+  document.addEventListener("keydown", e => {
+    if (e.key === "Escape") { links.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+  });
+
+  function calc() {
+    const plan = PLANS[val("plan")] || null;
+    const addons = $$('input[name="addon"]:checked').map(i => ADDONS[i.value]);
+    const period = Number(val("period")) === 3 ? 3 : 1;
+    const factor = period === 3 ? 1 - CONFIG.discount3 : 1;
+    const sum = (plan ? plan.price : 0) + addons.reduce((s, a) => s + a.price, 0);
+    const monthly = Math.round(sum * factor / 1000) * 1000;
+    return { plan, addons, period, monthly, total: monthly * period, quote: !!(plan && plan.price > 0) };
+  }
+
+  function message(c) {
+    const v = (n, ph) => val(n) || ph;
+    const L = [
+      `Halo ${CONFIG.brand}, saya mau pesan jasa sosial media marketing.`,
+      "",
+      `*Nama:* ${v("name", "(belum diisi)")}`,
+      `*Bisnis:* ${v("biz", "(belum diisi)")}`,
+      `*Jenis bisnis:* ${val("type")}`,
+      `*Platform utama:* ${val("platform")}`,
+      `*Paket:* ${c.plan ? c.plan.name : "(belum dipilih)"}`,
+      `*Durasi:* ${c.period === 3 ? "3 bulan" : "1 bulan"}`
+    ];
+    if (c.addons.length) L.push("*Tambahan:*", ...c.addons.map(a => "- " + a.name));
+    if (c.quote) L.push(`*Perkiraan biaya:* ${rp(c.monthly)}/bulan (total ${rp(c.total)})`);
+    if (val("note")) L.push(`*Catatan:* ${val("note")}`);
+    L.push("", "Mohon info langkah selanjutnya. Terima kasih!");
+    return L.join("\n");
+  }
+
+  function render() {
+    const c = calc();
+    const factor = c.period === 3 ? 1 - CONFIG.discount3 : 1;
+
+    Object.keys(PLANS).forEach(k => {
+      if (!PLANS[k].price) return;
+      const per = Math.round(PLANS[k].price * factor / 1000) * 1000;
+      $$(`[data-price="${k}"]`).forEach(el => el.textContent = num(per));
+      $$(`[data-note="${k}"]`).forEach(el => {
+        el.textContent = c.period === 3 ? `Ditagih untuk 3 bulan: ${rp(per * 3)}` : "Ditagih per bulan";
+      });
+    });
+    $$("[data-period]").forEach(b => b.setAttribute("aria-pressed", String(Number(b.dataset.period) === c.period)));
+
+    const text = message(c);
+    $("#bubble").innerHTML = esc(text).replace(/\*(.+?)\*/g, "<b>$1</b>") + "<time>sekarang</time>";
+
+    let totalText = "Pilih paket dulu";
+    if (c.plan && !c.quote) totalText = "Dibahas saat chat";
+    if (c.quote) totalText = `${rp(c.monthly)}/bln`;
+    $("#total").textContent = totalText;
+
+    const rows = [
+      ["Paket", c.plan ? c.plan.name : "-"],
+      ["Durasi", c.period === 3 ? "3 bulan" : "1 bulan"],
+      ["Tambahan", c.addons.length ? c.addons.map(a => a.name).join(", ") : "Tidak ada"],
+      ["Bisnis", val("biz") || "-"],
+      ["Platform", val("platform")],
+      ["Perkiraan biaya", c.quote ? `${rp(c.monthly)}/bln (total ${rp(c.total)})` : "Dibahas saat chat"]
+    ];
+    $("#review").innerHTML = rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("");
+  }
+  form.addEventListener("input", render);
+  form.addEventListener("change", render);
+
+  $$("[data-period]").forEach(b => b.addEventListener("click", () => {
+    form.elements.period.value = b.dataset.period;
+    render();
+  }));
+
+  let step = 1;
+  const prev = $("#prevBtn"), next = $("#nextBtn"), send = $("#sendBtn");
+
+  function show(n, scroll) {
+    step = n;
+    $$(".step").forEach(s => s.classList.toggle("is-active", Number(s.dataset.step) === n));
+    $$(".stepper li").forEach(li => {
+      const s = Number(li.dataset.s);
+      li.classList.toggle("is-on", s === n);
+      li.classList.toggle("is-done", s < n);
+    });
+    prev.hidden = n === 1;
+    next.hidden = n === 3;
+    send.hidden = n !== 3;
+    render();
+    if (scroll && $("#wizard").getBoundingClientRect().top < 0) {
+      $("#wizard").scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+
+  function setErr(id, msg, fieldId) {
+    $("#err-" + id).textContent = msg;
+    if (fieldId) $("#" + fieldId).classList.toggle("bad", !!msg);
+  }
+
+  function validate(n) {
+    let ok = true, first = null;
+    if (n === 1) {
+      const miss = !val("plan");
+      setErr("plan", miss ? "Pilih satu paket untuk lanjut." : "");
+      if (miss) { ok = false; first = form.elements.plan[0]; }
+    }
+    if (n === 2) {
+      [["name", "f-name", "Isi nama kamu."], ["biz", "f-biz", "Isi nama bisnismu."]].forEach(([id, f, msg]) => {
+        const miss = !val(id);
+        setErr(id, miss ? msg : "", f);
+        if (miss) { ok = false; first = first || $("#" + id); }
+      });
+    }
+    if (first) first.focus();
+    return ok;
+  }
+
+  next.addEventListener("click", () => { if (validate(step)) show(step + 1, true); });
+  prev.addEventListener("click", () => show(step - 1, true));
+  ["name", "biz"].forEach(id => $("#" + id).addEventListener("input", () => setErr(id, "", "f-" + id)));
+  form.elements.plan.forEach(r => r.addEventListener("change", () => setErr("plan", "")));
+
+  form.addEventListener("submit", e => {
+    e.preventDefault();
+    if (step < 3) { next.click(); return; }
+    if (!validate(1)) { show(1); return; }
+    if (!validate(2)) { show(2); return; }
+    const a = document.createElement("a");
+    a.href = waLink(message(calc()));
+    a.target = "_blank";
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  });
+
+  $$("[data-pick]").forEach(b => b.addEventListener("click", () => {
+    form.elements.plan.value = b.dataset.pick;
+    setErr("plan", "");
+    show(1);
+    $("#pesan").scrollIntoView({ behavior: "smooth" });
+  }));
+
+  render();
+})();
+</script>
+</body>
+</html>
